@@ -1,0 +1,31 @@
+/* Import your main theme */
+@theme "/home/cgp/.local/share/rofi/themes/nord-squared-clipboard.rasi"
+
+configuration {
+    show-icons: true;
+}
+
+/* Make icon size larger */
+element-icon {
+    size: 8em;
+}
+
+/* Reorder: text FIRST, then icon */
+element {
+    orientation: horizontal;
+    children: [ element-text, element-icon ];
+}
+
+/* Text alignment */
+element-text {
+    vertical-align: 0.5;
+}
+
+/* Padding */
+element normal.normal {
+    padding: 4px;
+}
+
+element selected.normal {
+    padding: 8px;
+}

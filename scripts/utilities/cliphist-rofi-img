@@ -1,0 +1,35 @@
+#!/bin/bash
+# If called without arguments, launch rofi with proper settings
+if [[ -z "$@" && -z "$ROFI_RETV" ]]; then
+    exec rofi -modi clipboard:"$0" \
+         -theme /home/cgp/.local/share/rofi/themes/nord-squared-clipboard.rasi \
+         -show clipboard \
+         -show-icons \
+         -lines 10
+fi
+tmp_dir="/tmp/cliphist"
+rm -rf "$tmp_dir"
+if [[ -n "$1" ]]; then
+    # Extract the ID from the info metadata
+    cliphist decode <<<"$ROFI_INFO" | wl-copy
+    exit
+fi
+mkdir -p "$tmp_dir"
+read -r -d '' prog <<EOF
+/^[0-9]+\s<meta http-equiv=/ { next }
+match(\$0, /^([0-9]+)\s(\[\[\s)?binary.*(jpg|jpeg|png|bmp)/, grp) {
+    system("echo " grp[1] "\\\\\t | cliphist decode >$tmp_dir/"grp[1]"."grp[3])
+    system("convert $tmp_dir/"grp[1]"."grp[3]" -resize 800x800 $tmp_dir/"grp[1]"_thumb."grp[3])
+    text = \$0
+    sub(/^[0-9]+\s+/, "", text)
+    print text"\0icon\x1f$tmp_dir/"grp[1]"_thumb."grp[3]
+    next
+}
+{
+    id = \$1
+    text = \$0
+    sub(/^[0-9]+\s+/, "", text)
+    print text
+}
+EOF
+cliphist list | gawk "$prog"

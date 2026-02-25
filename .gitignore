@@ -1,0 +1,30 @@
+# System files
+.DS_Store
+Thumbs.db
+*.swp
+*.swo
+*~
+
+# Runtime/cache
+.cache/
+*.log
+*.pid
+
+# Secret files (if any were added)
+*.key
+*.pem
+private/
+secrets/
+
+# Optional: Large files
+*.iso
+*.tar.gz
+*.zip
+
+# Optional: IDE specific
+.vscode/
+.idea/
+
+# Session/lock files
+.lock
+.session

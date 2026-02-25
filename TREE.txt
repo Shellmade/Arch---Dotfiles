@@ -1,0 +1,34 @@
+/home/cgp/Documents/dotfiles
+├── display
+│   ├── matugen
+│   └── nwg-displays
+├── editors
+│   ├── code
+│   └── obsidian
+├── hyprland
+│   ├── hypr
+│   ├── hypridle
+│   ├── hyprlock
+│   └── hyprpaper
+├── notifications
+│   ├── mako
+│   └── rofi
+├── scripts
+│   ├── screensaver
+│   └── utilities
+├── shell
+│   ├── fish
+│   ├── ghostty
+│   └── starship
+├── system
+│   ├── autostart
+│   ├── dconf
+│   └── session
+├── TREE.txt
+└── utilities
+    ├── cliphist
+    ├── kitty
+    ├── qt
+    └── remmina
+
+31 directories, 1 file

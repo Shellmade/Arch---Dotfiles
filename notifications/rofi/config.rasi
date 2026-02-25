@@ -1,0 +1,7 @@
+//@theme "/home/cgp/.local/share/rofi/themes/nord-squared.rasi"
+
+configuration {
+    display-drun: "Search";
+    modi: "drun,filebrowser";
+}
+

@@ -1,0 +1,33 @@
+[config]
+
+[templates.hyprland]
+input_path = "~/.config/matugen/templates/hyprland_colors.conf.template"
+output_path = "~/.config/hypr/colors.conf"
+
+[templates.rofi]
+input_path = "~/.config/matugen/templates/rofi_colors.rasi.template"
+output_path = "~/.local/share/rofi/themes/nord-squared.rasi"
+
+[templates.mako]
+input_path = "~/.config/matugen/templates/mako_colors.conf.template"
+output_path = "~/.config/mako/config"
+
+[templates.rofi_powermenu]
+input_path = "~/.config/matugen/templates/rofi_powermenu.rasi.template"
+output_path = "~/.local/share/rofi/themes/nord-powermenu.rasi"
+
+[templates.rofi_clipboard]
+input_path = "~/.config/matugen/templates/rofi_clipboard.rasi.template"
+output_path = "~/.local/share/rofi/themes/nord-squared-clipboard.rasi"
+
+[templates.waybar]
+input_path = "~/.config/matugen/templates/waybar_style.css.template"
+output_path = "~/.config/waybar/style.css"
+
+[templates.hyprlock]
+input_path = "~/.config/matugen/templates/hyprlock.conf.template"
+output_path = "~/.config/hypr/hyprlock.conf"
+
+[templates.swayosd]
+input_path = "~/.config/matugen/templates/swayosd_style.css.template"
+output_path = "~/.config/swayosd/style.css"
